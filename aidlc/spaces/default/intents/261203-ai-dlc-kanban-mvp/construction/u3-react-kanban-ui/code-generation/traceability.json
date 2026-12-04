@@ -1,0 +1,37 @@
+{
+  "stage": "code-generation",
+  "unit": "u3-react-kanban-ui",
+  "upstream_ids": [
+    "FR2","FR3","FR4.1","FR4.2","FR4.3","FR5","FR6","FR7","FR8.1","FR8.2","FR8.3","FR9.1","FR9.2","FR10","FR11.1","FR11.2","FR17","FR18",
+    "AC1","AC2","AC3","AC4","AC5","AC6","NFR3","NFR7"
+  ],
+  "coverage": [
+    {"id":"FR2","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"FR3","status":"OK","target":"frontend/src/styles.css"},
+    {"id":"FR4.1","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"FR4.2","status":"OK","target":"frontend/src/types.ts"},
+    {"id":"FR4.3","status":"OK","target":"app/main.py"},
+    {"id":"FR5","status":"OK","target":"frontend/src/components/UnitCard.tsx"},
+    {"id":"FR6","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"FR7","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"FR8.1","status":"OK","target":"frontend/src/api.ts"},
+    {"id":"FR8.2","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"FR8.3","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"FR9.1","status":"OK","target":"frontend/src/components/UnitCard.tsx"},
+    {"id":"FR9.2","status":"OK","target":"frontend/src/components/UnitCard.tsx"},
+    {"id":"FR10","status":"OK","target":"frontend/src/components/UnitCard.tsx"},
+    {"id":"FR11.1","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"FR11.2","status":"OK","target":"frontend/src/components/UnitCard.tsx"},
+    {"id":"FR17","status":"OK","target":"frontend/README.md"},
+    {"id":"FR18","status":"OK","target":"frontend/vite.config.ts"},
+    {"id":"AC1","status":"OK","target":"frontend/src/tests/App.test.tsx"},
+    {"id":"AC2","status":"OK","target":"frontend/src/tests/App.test.tsx"},
+    {"id":"AC3","status":"OK","target":"frontend/src/tests/App.test.tsx"},
+    {"id":"AC4","status":"OK","target":"frontend/src/tests/App.test.tsx"},
+    {"id":"AC5","status":"OK","target":"frontend/src/api.ts"},
+    {"id":"AC6","status":"OK","target":"frontend/src/App.tsx"},
+    {"id":"NFR3","status":"OK","target":"frontend/src/styles.css"},
+    {"id":"NFR7","status":"OK","target":"frontend/src/tests/App.test.tsx"}
+  ],
+  "reverse": []
+}

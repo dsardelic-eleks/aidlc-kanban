@@ -1,0 +1,28 @@
+{
+  "stage": "code-generation",
+  "unit": "u3-react-kanban-ui",
+  "version": 1,
+  "writes": [
+    { "path": "app/main.py" },
+    { "path": "frontend/.gitignore" },
+    { "path": "frontend/README.md" },
+    { "path": "frontend/index.html" },
+    { "path": "frontend/package.json" },
+    { "path": "frontend/package-lock.json" },
+    { "path": "frontend/tsconfig.json" },
+    { "path": "frontend/tsconfig.app.json" },
+    { "path": "frontend/tsconfig.node.json" },
+    { "path": "frontend/vite.config.ts" },
+    { "path": "frontend/src/App.tsx" },
+    { "path": "frontend/src/api.ts" },
+    { "path": "frontend/src/main.tsx" },
+    { "path": "frontend/src/styles.css" },
+    { "path": "frontend/src/test-setup.ts" },
+    { "path": "frontend/src/types.ts" },
+    { "path": "frontend/src/vite-env.d.ts" },
+    { "path": "frontend/src/components/StageColumn.tsx" },
+    { "path": "frontend/src/components/UnitCard.tsx" },
+    { "path": "frontend/src/tests/App.test.tsx" },
+    { "path": "tests/test_u2_api.py" }
+  ]
+}

@@ -26,3 +26,10 @@ aidlc/diagnostics/
 .aidlc/worktree-meta.json
 .aidlc/base-source-listing.tsv
 # END AI-DLC:gitignore
+
+# Local SQLite demo data
+kanban.db
+
+# Python cache
+__pycache__/
+*.py[cod]

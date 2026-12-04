@@ -1,0 +1,39 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-backend-foundation",
+  "upstream_ids": [
+    "FR12",
+    "FR13",
+    "FR14",
+    "FR15.1",
+    "FR15.2",
+    "FR15.3",
+    "FR16",
+    "FR4.1",
+    "FR4.3",
+    "FR6",
+    "FR17",
+    "FR18",
+    "AC2",
+    "AC5",
+    "AC6"
+  ],
+  "coverage": [
+    {"id":"FR12","status":"OK","target":"app/database.py"},
+    {"id":"FR13","status":"Deferred","target":"app/database.py"},
+    {"id":"FR14","status":"Deferred","target":"app/repository.py"},
+    {"id":"FR15.1","status":"OK","target":"app/seed.py"},
+    {"id":"FR15.2","status":"OK","target":"app/seed.py"},
+    {"id":"FR15.3","status":"OK","target":"app/seed.py"},
+    {"id":"FR16","status":"Deferred","target":"app/main.py"},
+    {"id":"FR4.1","status":"OK","target":"app/repository.py"},
+    {"id":"FR4.3","status":"OK","target":"app/main.py"},
+    {"id":"FR6","status":"OK","target":"app/main.py"},
+    {"id":"FR17","status":"Deferred","target":"aidlc/spaces/default/intents/261203-ai-dlc-kanban-mvp/construction/u1-backend-foundation/code-generation/code-summary.md"},
+    {"id":"FR18","status":"Deferred","target":"app/main.py"},
+    {"id":"AC2","status":"OK","target":"tests/test_api.py"},
+    {"id":"AC5","status":"Deferred","target":"tests/test_api.py"},
+    {"id":"AC6","status":"OK","target":"app/main.py"}
+  ],
+  "reverse": []
+}
