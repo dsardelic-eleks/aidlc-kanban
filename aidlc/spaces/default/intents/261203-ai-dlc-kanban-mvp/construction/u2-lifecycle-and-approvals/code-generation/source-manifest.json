@@ -1,0 +1,14 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-lifecycle-and-approvals",
+  "version": 1,
+  "writes": [
+    {"path":"app/lifecycle.py"},
+    {"path":"app/lifecycle_service.py"},
+    {"path":"app/main.py"},
+    {"path":"app/models.py"},
+    {"path":"app/repository.py"},
+    {"path":"tests/test_lifecycle.py"},
+    {"path":"tests/test_u2_api.py"}
+  ]
+}

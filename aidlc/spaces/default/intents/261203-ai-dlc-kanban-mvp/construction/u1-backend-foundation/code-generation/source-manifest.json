@@ -1,0 +1,21 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-backend-foundation",
+  "version": 1,
+  "writes": [
+    {"path":"app/__init__.py"},
+    {"path":"app/constants.py"},
+    {"path":"app/database.py"},
+    {"path":"app/main.py"},
+    {"path":"app/models.py"},
+    {"path":"app/repository.py"},
+    {"path":"app/seed.py"},
+    {"path":"tests/conftest.py"},
+    {"path":"tests/test_api.py"},
+    {"path":"tests/test_database.py"},
+    {"path":"tests/test_repository.py"},
+    {"path":"tests/test_seed.py"},
+    {"path":"pytest.ini"},
+    {"path":"requirements.txt"}
+  ]
+}
